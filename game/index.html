@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Turkey Run — The Great Thanksgiving Escape</title>
+<style>
+  html, body {
+    margin: 0; padding: 0; height: 100%;
+    background: #2b1a0e;
+    font-family: "Trebuchet MS", "Segoe UI", Verdana, sans-serif;
+  }
+  #wrap {
+    min-height: 100%; display: flex; flex-direction: column;
+    align-items: center; justify-content: center; gap: 10px;
+    background: radial-gradient(ellipse at 50% 30%, #4a2c14 0%, #2b1a0e 70%);
+  }
+  canvas {
+    width: min(1280px, 96vw); height: auto; aspect-ratio: 16 / 9;
+    border: 4px solid #c97b2d; border-radius: 10px;
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.6);
+    background: #f7c873; display: block; cursor: pointer;
+  }
+  #hint {
+    color: #f3d9a4; font-size: 14px; letter-spacing: 0.4px;
+    text-align: center; max-width: 1280px; line-height: 1.5;
+  }
+  #hint b { color: #ffd23e; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div id="hint"><b>SPACE / &uarr;</b> jump &nbsp;&middot;&nbsp; <b>&darr; / S</b> slide under knives &nbsp;&middot;&nbsp; <b>SHIFT</b> gobble-dash &nbsp;&middot;&nbsp; <b>P</b> pause &nbsp;&middot;&nbsp; <b>M</b> mute &nbsp;&middot;&nbsp; <b>R</b> restart &nbsp;&middot;&nbsp; Click / tap also jumps</div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
